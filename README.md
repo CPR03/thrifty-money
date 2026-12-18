@@ -26,9 +26,9 @@ It also guards against simple mistakes:
 ## How it's built
 
 - **Flutter + Dart**: one codebase for Android and iOS, with a layout that adjusts to the screen size (`lib/responsive.dart`).
-- **Saved on the phone, no server.** Expenses and wants are saved as JSON files in the app's documents folder (`path_provider`). Simple settings use `shared_preferences`.
-- **Charts** with `pie_chart` and `d_chart`.
-- **Navigation**: an animated bottom navigation bar. Fonts come from Google Fonts.
+- **Saved on the phone, no server.** Expenses and wants are saved as JSON files in the app's documents folder (`path_provider`).
+- **Charts**: a pie chart (`pie_chart`) and a bar chart (`charts_flutter`); you switch between them on the overview.
+- **Fonts** from Google Fonts (`google_fonts`).
 
 ```
 lib/
